@@ -1,3 +1,9 @@
-# Hyper v7.5
+# Documentation
 
-Development repository.
+Contains:
+
+- Research reports
+- Audits
+- RFCs
+- Roadmaps
+- Verification reports
