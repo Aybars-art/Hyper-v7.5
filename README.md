@@ -16,4 +16,4 @@ Phase 3 🚧 Enhancement Sprints
   ⏳ Sprint 3.6 — Evaluation
   ⏳ Sprint 3.7 — Memory
 Phase 4 ⏳ RFC & Final Review
-Phase 5 ⏳ Release Preparation
+Phase 5 ⏳ Release Preparation 
