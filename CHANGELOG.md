@@ -17,5 +17,6 @@
 - Sprint 4.7: approved entry to Phase 5 with release conditions.
 - Phase 5.1: froze the v7.5 source at 8,752 words; evaluation remained pending.
 - Phase 5.2: froze and later revalidated project documentation during repository reconciliation.
+- Phase 5.3: generated a byte-identical release-candidate artifact from the frozen source and bound it to a release-candidate record; evaluation and final release remain pending.
 
 This log summarizes repository-verifiable milestones. It does not claim evaluation completion or final release.
