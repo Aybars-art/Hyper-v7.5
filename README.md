@@ -70,4 +70,4 @@ hyper v7.5/
 
 ## Change workflow (summary)
 
-All changes flow through scoped sprints against `source/hyper_v7_5_working.md` only. Every behavioral change must name its owning section per §3, avoid duplicate governance, and register an evaluation case. Details: [source/README.md](source/README.md).
+All behavioral architecture changes flow through scoped sprints against `source/hyper_v7_5_working.md` only. Every behavioral change must name its owning section per §3, avoid duplicate governance, and register an evaluation case. Documentation-only maintenance follows the applicable freeze and exception records in `rfc/`. Details: [source/README.md](source/README.md).

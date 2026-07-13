@@ -8,7 +8,7 @@
 | # | Item | Status | Evidence |
 |---|---|---|---|
 | 1 | Phase 3 sprint coverage | **Pass** | 44/44 signature strings present on disk — every addition from Sprints 3.1–3.7, both residual passes, all F-set behaviors, and all seven defect fixes (V-04…V-14) located verbatim |
-| 2 | Section completeness | **Pass** | §1–§13 all present; 44 subsections; no gaps in numbering; §5.10/§6.10 correctly appended without renumbering |
+| 2 | Section completeness | **Pass** | §1–§13 all present; 43 subsections; no gaps in numbering; §5.10/§6.10 correctly appended without renumbering |
 | 3 | Rule placement | **Pass** | Spot-verified per sprint report at introduction and re-confirmed in audit 4.2: every Phase-3 rule sits in its §3-registered owner's section |
 | 4 | Module integration | **Pass** | Cross-module touchpoints (§6.2→Security, §6.7→§4.3/§4.4, §5.2→§4) are reference-based; no module redefines another's concepts |
 | 5 | Ownership consistency | **Pass** | "sole owner" restatements: 0; §3 table intact and unedited since Phase 2; single documented exception class (safety-salience retentions) |

@@ -12,7 +12,7 @@ Audits, sprint reports, RFCs, and evaluation documentation for the Hyper v7.5 sp
 | `audit.md` | Sprint 4.2 architecture audit; findings preserved with statuses updated in place (L-5 closed by Sprint 4.6 F-1) | ✓ current, statuses maintained |
 | `verification.md` | Sprint 4.3 implementation verification; W-2 closed by F-1; Phase 5.1 status addendum | ✓ current, statuses maintained |
 | `missing_behaviors.md` | Sprint 4.4 final behavior-gap review (no material gaps; three low-priority v8 candidates) | ✓ current |
-| `cross_model_review.md` | Sprint 4.5 cross-model behavior comparison | ✓ current |
+| `cross_model_review.md` | Sprint 4.5 cross-model behavior comparison | ⚠ historical snapshot; provenance-limited, source manifest not materialized |
 | `compiler_report.md` | Materialized Sprint 4.6 compiler closure record; provenance-limited, source-bound | ✓ current |
 | `../rfc/v7_5_freeze_manifest.md` | Phase 5.1 version-freeze acceptance record (hashes, canonical counts, release conditions) | ✓ current |
 | `../rfc/v7_5_documentation_freeze.md` | Phase 5.2 documentation-freeze record | ✓ current |

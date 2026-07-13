@@ -9,10 +9,10 @@
 
 ## Source-of-truth policy
 
-- Every behavioral rule has exactly **one canonical owner**, registered in the working file's **§3 ownership table**. Sections marked **(canonical)** (§1.1, §4.2, §4.3, §6.1, §6.4) define concepts once; everything else references them.
+- Every runtime decision listed in the working file's **§3 ownership table** has exactly **one final owner**. Behavioral rules are authoritative only in the active v7.5 source; §11's evaluation and storage boundary is intentionally outside the runtime-decision table. Sections marked **(canonical)** (§1.1, §4.2, §4.3, §6.1, §6.4) define concepts once; everything else references them.
 - **§6.1 is the sole research-activation authority** — no rule elsewhere creates a research trigger.
 - **§13 carries no rules** — it states explicitly that all behavior is defined in §1–§12, eliminating the historical drift channel between the spec and its summary.
-- There is no second copy of any rule anywhere in the repository. If a deployment needs a compact variant, it must be **generated** from the working file, never hand-maintained.
+- There is no second authoritative runtime copy of any v7.5 rule. The v7.0 reference and project documentation may quote or summarize rules for history and provenance, but they do not define current runtime behavior. If a deployment needs a compact variant, it must be **generated** from the working file, never hand-maintained.
 
 ## Version workflow
 

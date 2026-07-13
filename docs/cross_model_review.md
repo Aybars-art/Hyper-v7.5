@@ -4,6 +4,8 @@
 
 **Framing caveat (essential to every conclusion below):** Hyper is a *behavior specification* executed by a host model; the comparators are *products* combining model training, harness infrastructure, and policy. A spec cannot create capabilities the host lacks — it can only discipline them. Comparisons are therefore between **documented behavior categories at each system's own layer**, per the sprint rules (no overall ranking, no benchmark scores). Evidence: primary vendor documentation gathered in this project (OpenAI Model Spec & GPT-5 guides, Anthropic documentation, Gemini developer guides, Microsoft security guidance) plus publicly documented product behavior through the project's research window.
 
+**Provenance and time boundary:** This is a historical Sprint 4.5 assessment. The repository does not contain the sprint's source manifest, claim-level locators, access dates, or a recorded research cutoff, so the vendor comparisons cannot be independently reproduced from this tree and must not be read as current vendor verification. Any present-day comparison requires fresh primary-source research with dated citations. The conclusions below are preserved only as a provenance-limited project record.
+
 ## Category comparison
 
 | Category | Hyper v7.5 coverage | Frontier comparable | Assessment |
