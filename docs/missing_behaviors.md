@@ -62,4 +62,6 @@ The three Partials are all single-clause extensions of existing owned rules (§5
 
 ---
 
-**Repository-reconciliation correction (2026-07-12):** “Sprint 4.0 / 5.0” above is a superseded historical scheduling label. The current repository state is Phase 5.2 revalidated, Phase 5.3 not started, with evaluation still pending as a release condition. This correction changes no behavior finding or release requirement.
+**Repository-reconciliation correction (2026-07-12):** “Sprint 4.0 / 5.0” above is a superseded historical scheduling label. As of 2026-07-12, the repository state was Phase 5.2 revalidated, Phase 5.3 not started, with evaluation still pending as a release condition. This correction changes no behavior finding or release requirement.
+
+**Phase 5.3 status addendum (2026-07-13):** Release-candidate preparation is complete. The generated candidate is recorded in `../rfc/v7_5_release_candidate.md`; evaluation remains **PENDING — DIRECTORY ABSENT** and release-blocking. No behavior finding changed.
